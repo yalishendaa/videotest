@@ -4,8 +4,8 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Videotest",
-  description: "A Next.js starter ready for Vercel deployment",
+  title: "Scratch & Win",
+  description: "A fun virtual scratch-card game. No real money.",
 };
 
 export default function RootLayout({

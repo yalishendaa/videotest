@@ -1,6 +1,6 @@
-# Videotest
+# Scratch & Win
 
-A minimal Next.js + TypeScript + Tailwind CSS starter, ready for Vercel deployment.
+A fun virtual scratch-card game built with Next.js + TypeScript + Tailwind CSS. No real money, no backend — just browser-side fun.
 
 ## Stack
 
@@ -8,40 +8,35 @@ A minimal Next.js + TypeScript + Tailwind CSS starter, ready for Vercel deployme
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS v4](https://tailwindcss.com/)
 
-## Getting started
+## How to play
 
-### Install dependencies
+1. Scratch the covered panels with your finger or mouse
+2. Reveal 6 panels to unlock the result
+3. Match 3 identical symbols in a row, column, or diagonal to win virtual money
+4. Hit **New Ticket** to play again
+5. Balance persists in `localStorage` across refreshes (reset with the ↺ button)
+
+## Getting started
 
 ```bash
 npm install
-```
-
-### Run locally
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3000](http://localhost:3000).
 
-### Build for production
+## Build for production
 
 ```bash
 npm run build
-```
-
-### Start production server
-
-```bash
 npm start
 ```
 
 ## Deploy on Vercel
 
-1. Push this repository to GitHub (already done).
-2. Go to [vercel.com](https://vercel.com) and click **Add New Project**.
-3. Import this repository.
-4. Vercel will auto-detect Next.js — no extra configuration needed.
-5. Click **Deploy**.
+1. Push to GitHub (already done).
+2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import this repo.
+3. Vercel auto-detects Next.js — no extra configuration needed.
+4. Click **Deploy**.
 
-For environment variables, copy `.env.example` to `.env.local` and fill in the values before deploying.
+No environment variables required.
